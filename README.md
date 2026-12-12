@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | 📁 **[`/Coding`](./Coding)** | **Experimental Pipeline** | 4 end-to-end Google Colab notebooks (`.ipynb`) with Google Drive persistence and automatic GitHub data fallback. |
 | 📁 **[`/data`](./data)** | **Corpora & Artifacts** | Standardized Tri-Corpus `.parquet`/`.json` files, few-shot retrieval bundles, and Granite 3.1 2B generation outputs. |
-| 📁 **[`/IEEE_Paper`](./IEEE_Paper)** | **IEEE Manuscript** | Camera-ready `IEEEtran` LaTeX source (`main.tex`), compiled PDF, architecture diagram, final `.csv` table, and 300-DPI results figure. |
+| 📁 **[`/IEEE_Paper`](./IEEE_Paper)** | **IEEE Manuscript** | Compiled IEEE manuscript (PDF), architecture diagram, final `.csv` metrics table, and 300-DPI results figure. |
 | 📁 **[`/Readings`](./Readings)** | **Scoping Review** | PRISMA-ScR literature synthesis matrix (`Scoping_Review_Matrix.md`) covering core healthcare prompting papers. |
 
 ---
